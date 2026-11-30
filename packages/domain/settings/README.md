@@ -1,0 +1,1 @@
+# settings — everything the owner controls from the admin: feature switches, menus, home sections, filters shown, synonyms, theme versions. Each change: draft -> preview -> publish -> audit log -> one-click rollback.

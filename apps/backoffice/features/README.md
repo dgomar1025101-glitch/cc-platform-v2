@@ -1,0 +1,1 @@
+# features — intake/ (photos -> AI suggestion -> employee checks, sets price), items/, reservations/, review-queue/, theme/, settings/ (feature switches), menus/, home-sections/, categories/, filters/, synonyms/, translations/, users-roles/, audit-log/, stats/
